@@ -4,7 +4,7 @@ A machine learning project that predicts the type of accident occurring at a
 Pressurized Water Reactor (PWR) nuclear power plant, based on sensor readings
 (pressure, temperature, flow rate, etc.).
 
-**Author:** Doston — Tashkent State Technical University, Faculty of Power
+**Author:** Dostonbek Ashirov — Tashkent State Technical University, Faculty of Power
 Engineering, Nuclear Power Plants specialization, 4th year
 
 **Live demo:** [https://npp-accident-classifier-kvvxnnyg2cb4erv6cc9eot.streamlit.app/](https://npp-accident-classifier-kvvxnnyg2cb4erv6cc9eot.streamlit.app/)
